@@ -8,6 +8,7 @@ IoC = ApplicationContext
           org.springframework.context spring-context
 
 1. web.xml
+
   `<context-param>`
 
      `<param-name>contextConfigLocation</param-name>`
