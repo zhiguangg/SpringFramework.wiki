@@ -16,6 +16,9 @@ IoC = ApplicationContext
      `<parem-value>classpath:application-context.xml</param-value>`
 
   `</context-param>`
-  <listener>
-    <listener-class>org.springframeowork.web.context.ContextLoaderListner</listener-class>
-  </listener>
+  
+  `<listener>`
+
+    `<listener-class>org.springframeowork.web.context.ContextLoaderListner</listener-class>`
+
+  `</listener>`
