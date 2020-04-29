@@ -2,3 +2,16 @@ Welcome to the SpringFramework wiki!
 
 ## Main Modules
 ![](https://howtodoinjava.com/wp-content/uploads/2015/02/spring-modules.png)
+
+## IoC Container initialization
+IoC = ApplicationContext
+          org.springframework.context spring-context
+
+1. web.xml
+  <context-param>
+     <param-name>contextConfigLocation</param-name>
+     <parem-value>classpath:application-context.xml</param-value>
+  </context-param>
+  <listener>
+    <listener-class>org.springframeowork.web.context.ContextLoaderListner</listener-class>
+  </listener>
