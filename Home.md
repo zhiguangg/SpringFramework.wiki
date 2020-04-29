@@ -4,7 +4,8 @@ Welcome to the SpringFramework wiki!
 ![](https://howtodoinjava.com/wp-content/uploads/2015/02/spring-modules.png)
 
 ## IoC Container initialization
-IoC = ApplicationContext
+
+   IoC = ApplicationContext
           org.springframework.context spring-context
 
 1. web.xml
@@ -15,5 +16,11 @@ IoC = ApplicationContext
   `</context-param>`
   
   `<listener>`
-    `<listener-class>org.springframeowork.web.context.ContextLoaderListner</listener-class>`
+    `<listener-class>org.springframeowork.web.context.ContextLoaderListener</listener-class>`
   `</listener>`
+  
+  `ApplicationContext cxt = new FileSystemXmlApplicationContext("/home/user/conf/application-context.xml");`
+ 
+  `ApplicationContext cxt = new ClassPathXmlApplicationContext("application-context.xml");`
+
+2. 
