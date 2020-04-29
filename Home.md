@@ -25,4 +25,4 @@ Welcome to the SpringFramework wiki!
 
 ## bean definition
 
-  <bean id="ScrewDriver" class="com.java.course.ScrewDriver" ></bean>
+  `<bean id="ScrewDriver" class="com.java.course.ScrewDriver"></bean>`
