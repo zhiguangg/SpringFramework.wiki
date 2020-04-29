@@ -9,16 +9,11 @@ IoC = ApplicationContext
 
 1. web.xml
 
-  `<context-param>
-
+  `<context-param>`
      `<param-name>contextConfigLocation</param-name>`
-
      `<parem-value>classpath:application-context.xml</param-value>`
-
-  </context-param>`
+  `</context-param>`
   
   `<listener>`
-
     `<listener-class>org.springframeowork.web.context.ContextLoaderListner</listener-class>`
-
   `</listener>`
