@@ -8,7 +8,7 @@ Welcome to the SpringFramework wiki!
    IoC = ApplicationContext
           org.springframework.context spring-context
 
-web.xml
+* web.xml
 
   `<context-param>`
      `<param-name>contextConfigLocation</param-name>`
@@ -19,7 +19,10 @@ web.xml
     `<listener-class>org.springframeowork.web.context.ContextLoaderListener</listener-class>`
   `</listener>`
   
-`ApplicationContext cxt = new FileSystemXmlApplicationContext("/home/user/conf/application-context.xml");`
+* `ApplicationContext cxt = new FileSystemXmlApplicationContext("/home/user/conf/application-context.xml");`
  
-`ApplicationContext cxt = new ClassPathXmlApplicationContext("application-context.xml");`
+* `ApplicationContext cxt = new ClassPathXmlApplicationContext("application-context.xml");`
 
+## bean definition
+
+  <bean id="ScrewDriver" class="com.java.course.ScrewDriver" ></bean>
