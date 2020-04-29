@@ -29,4 +29,4 @@ Welcome to the SpringFramework wiki!
 ## bean usuage
 `ApplicationContext cxt = new ClassPathXmlApplicationContext("application-context.xml");`
 `ScrewDriver screwDriver = cxt.getBean("ScrewDriver, ScrewDriver.class);`
-
+`screwDriver.methodName`
