@@ -30,3 +30,6 @@ Welcome to the SpringFramework wiki!
 `ApplicationContext cxt = new ClassPathXmlApplicationContext("application-context.xml");`
 `ScrewDriver screwDriver = cxt.getBean("ScrewDriver, ScrewDriver.class);`
 `screwDriver.methodName();`
+
+## scope of bean
+singleton  -- default,    prototype,           request,   session, global session, application
