@@ -45,4 +45,8 @@ singleton  -- default,    prototype,           request,   session, global sessio
 * setter based -- 
   `<property name="color" value="red"></property>`
 * autowiring -- byName, byType, byContructor. eg <bean id="xxx" class="xxx" autowire="byName"></bean>
-## configuration -- xml vs annotation
+## bean configuration -- xml vs annotation
+* @Component: define bean
+* @Value: properties
+* @Autowired & @Resource (JSR) (if remove spring later):
+* @PostContruct & @PreDestroy: life cycle 
