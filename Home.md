@@ -44,4 +44,4 @@ singleton  -- default,    prototype,           request,   session, global sessio
   another bean: `<ref bean="beanName" />`
 * setter based -- 
   `<property name="color" value="red"></property>`
-* autowiring -- byName, byType, 
+* autowiring -- byName, byType, byContructor 
