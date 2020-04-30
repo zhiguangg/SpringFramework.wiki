@@ -33,6 +33,6 @@ Welcome to the SpringFramework wiki!
 
 ## scope of bean
 singleton  -- default,    prototype,           request,   session, global session, application
-## life cycle of bean
+## life cycles of bean
   init-method, destroy-method. 
   * Destroy method is not called for beans of scope prototype. This is because the context doesn't keep track of the prototype scope objects (if it does, it will cause a memory leak as spring doesn't know when to dispose it).
