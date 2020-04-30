@@ -37,4 +37,7 @@ singleton  -- default,    prototype,           request,   session, global sessio
   init-method, destroy-method. 
   * Destroy method is not called for beans of scope prototype. This is because the context doesn't keep track of the prototype scope objects (if it does, it will cause a memory leak as spring doesn't know when to dispose it).
 
-## Dependency Injection -- constructor based vs setter based
+## Dependency Injection 
+* constructor based -- strong
+  map, list, set, properties
+* setter based -- configurable
