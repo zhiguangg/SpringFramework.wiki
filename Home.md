@@ -39,5 +39,7 @@ singleton  -- default,    prototype,           request,   session, global sessio
 
 ## Dependency Injection 
 * constructor based -- strong
-  map, list, set, properties
+  map, list, set, properties,
+  vs properties file
+  another bean: <ref bean="beanName" />
 * setter based -- configurable
