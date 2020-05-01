@@ -64,5 +64,9 @@ singleton  -- default,    prototype,           request,   session, global sessio
 * XML schema-based AOP, 
 * @AspectJ annotation-based AOP --aspectjewaver.jar or maven 
 ### define Aspect: <bean id= class= />; @Aspect
-### define Pointcut: @Pointcut("designator(modifier? return-type declaring-type? name(param) throws?)
-                          execution, within; public private; package; () (..)
+### define Pointcut: @Pointcut("designator(modifier? return-type declaring-type? name(param) throws?)execution, within; public private; package; () (..); returning=; throwing=;
+### define Advice: 
+* @Before(" ")public void doLog() {}
+* @AfterReturning("")
+* @AfterThrowing("")
+* @After("")
