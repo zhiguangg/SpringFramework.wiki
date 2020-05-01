@@ -66,7 +66,7 @@ singleton  -- default,    prototype,           request,   session, global sessio
 ### define Aspect: <bean id= class= />; @Aspect
 ### define Pointcut: @Pointcut("designator(modifier? return-type declaring-type? name(param) throws?)execution, within; public private; package; () (..); returning=; throwing=;
 ### define Advice: 
-* @Before(" ") public void doLog(JointPoint jp) {}
+* @Before(pointcut="", returning="retVal", throwing="ex") public void doLog(JointPoint jp) {}
 * @AfterReturning("")
 * @AfterThrowing("")
 * @After("")
