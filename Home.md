@@ -1,4 +1,4 @@
-Welcome to the SpringFramework wiki!
+Welcome to the SpringFramework Notes!
 
 ## Main Modules
 ![](https://howtodoinjava.com/wp-content/uploads/2015/02/spring-modules.png)
@@ -58,5 +58,5 @@ singleton  -- default,    prototype,           request,   session, global sessio
 * Join point -- function execution or property visit
 * Advice -- the method to be executed at the specific point of function execution. Before, After returning, After throwing,After finally, around
 * Pointcut -- expression to match 
- 
- 
+### Spring AOP vs AOP vs AspectJ 
+### Spring AOP: XML schema-based AOP, @AspectJ annotation-based AOP
