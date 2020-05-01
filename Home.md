@@ -3,6 +3,7 @@ Welcome to the SpringFramework wiki!
 ## Main Modules
 ![](https://howtodoinjava.com/wp-content/uploads/2015/02/spring-modules.png)
 
+# IoC
 ## IoC Container initialization
 
    IoC = ApplicationContext
@@ -50,3 +51,5 @@ singleton  -- default,    prototype,           request,   session, global sessio
 * @Value: properties
 * @Autowired & @Resource (JSR) (if remove spring later):
 * @PostContruct & @PreDestroy: life cycle 
+
+# AOP
