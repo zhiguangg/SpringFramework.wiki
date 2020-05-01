@@ -54,9 +54,15 @@ singleton  -- default,    prototype,           request,   session, global sessio
 
 # AOP
 ### pros -- remove redundant code, decouple business logic from non business logic (log, security etc)
-* Aspect -- log, security "function" etc
+* Aspect -- function to be executed, such as log, security etc
 * Join point -- function execution or property visit
 * Advice -- the method to be executed at the specific point of function execution. Before, After returning, After throwing,After finally, around
 * Pointcut -- expression to match 
+* * 
 ### Spring AOP vs AOP vs AspectJ 
-### Spring AOP: XML schema-based AOP, @AspectJ annotation-based AOP
+### Spring AOP: 
+* XML schema-based AOP, 
+* @AspectJ annotation-based AOP --aspectjewaver.jar or maven 
+### define Aspect: <bean id= class= />; @Aspect
+### define Pointcut: @Pointcut("designator(modifier? return-type declaring-type? name(param) throws?)
+                          execution, within; public private; package; () (..)
