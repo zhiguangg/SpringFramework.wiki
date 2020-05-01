@@ -53,3 +53,10 @@ singleton  -- default,    prototype,           request,   session, global sessio
 * @PostContruct & @PreDestroy: life cycle 
 
 # AOP
+### pros -- remove redundant code, decouple business logic from non business logic (log, security etc)
+* Aspect -- log, security "function" etc
+* Join point -- function execution or property visit
+* Advice -- the method to be executed at the specific point of function execution. Before, After returning, After throwing,After finally, around
+* Pointcut -- expression to match 
+ 
+ 
