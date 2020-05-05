@@ -97,3 +97,14 @@ singleton  -- default,    prototype,           request,   session, global sessio
 * Map
 * Model
 * ModelAndView
+## ViewResolver
+### InternalResourceViewResolver
+* org.springframework.web.servlet.view.InternalResouceViewResolver
+### FreeMarkerViewResolver
+* FreeMarker
+* need a bean org.springframework.web.servlet.view.freemarker.FreeMarkerConfigurer, property templateLoaderPath
+* org.springframework.web.servlet.view.freemarker.FreeMarkerViewResolver
+### ContentNegotiatingViewResolver
+* VireResolver combo
+* postfix: user.json, user.xml, user.pdf
+* Accept (media types: application/json, application/xml
