@@ -108,3 +108,4 @@ singleton  -- default,    prototype,           request,   session, global sessio
 * VireResolver combo
 * postfix: user.json, user.xml, user.pdf
 * Accept (media types: application/json, application/xml
+### DefaultRequestToViewNameTranslator
