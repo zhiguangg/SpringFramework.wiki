@@ -71,3 +71,29 @@ singleton  -- default,    prototype,           request,   session, global sessio
 * @AfterThrowing("")
 * @After("")
 * @Around("")public void doLog(ProceedingJointPoint jp) {}
+
+## Controller
+###  @RequestMapping: 
+* name
+* value & path
+* method - GET POST PUT DELETE 
+* params - headers 
+* consumes - "Content-Type"
+* produces -
+### method parameters
+* HttpServletRequest/HttpServletResponse, HttpSession (Servlet API)
+* Reader/Writer  
+* @PathVariable
+* @RequestParam
+* @RequestHeader
+* HttpEntity
+* @RequestBody
+* Map/Model/ModelMap
+### return type
+* void
+* String - view name, @ResponseBody
+* HttpEntity
+* View
+* Map
+* Model
+* ModelAndView
