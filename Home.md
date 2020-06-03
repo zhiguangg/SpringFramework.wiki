@@ -111,3 +111,4 @@ singleton  -- default,    prototype,           request,   session, global sessio
 ### DefaultRequestToViewNameTranslator
 
 # *** Annotation-based development  ***
+![Spring Annotation Based](https://user-images.githubusercontent.com/29063915/83683364-46932980-a5b3-11ea-9f70-a76eab8e73a8.png)
